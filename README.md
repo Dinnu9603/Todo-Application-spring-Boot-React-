@@ -112,6 +112,5 @@ http://localhost:3000
 
 ---
 
-## 👨‍💻 Author
-
-Developed as part of assignment submission.
+OutPut:
+<img width="1366" height="768" alt="Image" src="https://github.com/user-attachments/assets/a3006c3a-138c-4a37-b15d-2d1187d1efdc" />
